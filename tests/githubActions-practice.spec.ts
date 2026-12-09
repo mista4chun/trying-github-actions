@@ -18,4 +18,4 @@ test("kick start with playwright 3", async({page}) => {
     console.log(await page.title())
     expect(page).toHaveTitle("Swag Labs wrong")
     console.log("Ending Practice Test 3")
-})
+}) 
