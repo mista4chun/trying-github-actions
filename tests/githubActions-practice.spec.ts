@@ -9,13 +9,13 @@ test("kick start with playwright", async({page}) => {
 test("kick start with playwright 2", async({page}) => {
     console.log('My second test')
     await page.goto("https://www.saucedemo.com");
-    expect(page).toHaveTitle("Swag Labs")
+    await expect(page).toHaveTitle("Swag Labs")
 })
 
 test("kick start with playwright 3", async({page}) => {
     console.log('My third test')
     await page.goto("https://www.saucedemo.com");
     console.log(await page.title())
-    expect(page).toHaveTitle("Swag Labs wrong")
+    await expect(page).toHaveTitle("Swag Labs wrong")
     console.log("Ending Practice Test 3")
 }) 
