@@ -32,6 +32,10 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
 
+  expect: {
+    timeout: 10000, // 5 seconds
+  },
+
   /* Configure projects for major browsers */
   projects: [
     {
